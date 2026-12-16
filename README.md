@@ -1,6 +1,5 @@
 # Data Science Graduate | Aspiring Data Engineer
 
-
 ## About Me
 
 Data Science graduate with a background in Python, SQL, data analysis, and machine learning.
